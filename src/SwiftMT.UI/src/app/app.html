@@ -1,0 +1,25 @@
+<header class="bar">
+  <h1>MT103 → pacs.008</h1>
+  <div class="actions">
+    <button type="button" class="secondary" (click)="loadSample()">Load sample</button>
+    <button type="button" class="primary" (click)="convert()">Convert</button>
+  </div>
+</header>
+
+<main class="panes">
+  <section class="pane">
+    <h2>MT input</h2>
+    <textarea spellcheck="false" [value]="input()" (input)="onInput($event)" placeholder="Paste MT103 here"></textarea>
+  </section>
+  <section class="pane">
+    <h2>pacs.008 output</h2>
+    <textarea spellcheck="false" readonly [value]="output()" placeholder="Converted XML appears here"></textarea>
+  </section>
+</main>
+
+@if (errors().length || warnings().length) {
+  <footer class="messages">
+    @for (e of errors(); track e) { <p class="error">{{ e }}</p> }
+    @for (w of warnings(); track w) { <p class="warning">{{ w }}</p> }
+  </footer>
+}
