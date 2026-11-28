@@ -55,3 +55,28 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Angular / Node (src/SwiftMT.UI)
+node_modules/
+dist/
+.angular/
+out-tsc/
+.sass-cache/
+coverage/
+__screenshots__/
+npm-debug.log
+yarn-error.log
+
+# Editors / OS
+.idea/
+.history/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
