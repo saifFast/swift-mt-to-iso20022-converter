@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/SwiftMT.Api/">
+    <Project Path="SwiftMT.Api/SwiftMT.API.csproj" />
+  </Folder>
+  <Project Path="SwiftMT.Core/SwiftMT.Core.csproj" />
+</Solution>
