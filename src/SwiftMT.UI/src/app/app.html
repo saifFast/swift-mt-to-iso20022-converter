@@ -1,6 +1,7 @@
 <header class="bar">
   <h1>MT103 → pacs.008</h1>
   <div class="actions">
+    <button type="button" class="secondary" (click)="toggleTheme()">{{ theme() === 'dark' ? 'Light' : 'Dark' }} theme</button>
     <button type="button" class="secondary" (click)="loadSample()">Load sample</button>
     <button type="button" class="primary" (click)="convert()">Convert</button>
   </div>
